@@ -289,7 +289,7 @@ function ui(){
   box.onchange=()=>{const p=picks().slice();if(box.checked){if(p.length>=MAX){box.checked=false;say('圖卡最多放 '+MAX+' 個潛點，先取消一個再選。');return}p.push(r.id)}else p.splice(p.indexOf(r.id),1);S.spots[S.area]=a.spots.map(q=>q[0]).filter(id=>p.includes(id));say('');render()};
   const l=el('label',{},box,el('span',{textContent:r.n}));if(mid)l.append(el('small',{textContent:(DIR[mid[1]]||'')+(mid[2]?' '+Math.round(mid[2])+' 秒':'')}));
   return el('tr',{},el('th',{scope:'row'},l),...r.v.map(v=>el('td',{className:v?'w'+level(v[0]):'wx',textContent:v?v[0].toFixed(1):'–'})))}));
- $('tabnote').textContent=any?'氣象署 '+md(D.wave.issue)+' '+hh(D.wave.issue)+'發布，浪小的排前面。小字是浪從哪個方向來、週期幾秒。':'氣象署的潛點預報只到未來三天，這天還沒有。可以在「店裡補充」自己填浪高。';
+ $('tabnote').textContent=any?'氣象署 '+md(D.wave.issue)+' '+hh(D.wave.issue)+'發布'+(D.direct?'（剛直接向氣象署讀取）':'')+'，浪小的排前面。小字是浪從哪個方向來、週期幾秒。':'氣象署的潛點預報只到未來三天，這天還沒有。可以在「店裡補充」自己填浪高。';
  const b=a.buoy,o=b&&D.obs?.[b[0]],tp=a.temp&&D.obs?.[a.temp[0]]?.temp,g=[];
  if(o?.wave)g.push(b[1]+' '+hh(o.wave[1])+'：浪高 '+o.wave[0].toFixed(1)+' m'+(o.per?'、週期 '+Math.round(o.per[0])+' 秒':'')+(o.bf?'、風 '+o.bf[0]+' 級'+(o.gust?'（陣風 '+o.gust[0]+' 級）':''):'')+(o.temp?'、水溫 '+o.temp[0].toFixed(1)+'°C':'')+'。');
  if(tp)g.push(a.temp[1]+' '+hh(tp[1])+'：水溫 '+tp[0].toFixed(1)+'°C。');
@@ -330,11 +330,12 @@ $('link').onclick=()=>{if(!S.shop){$('shop').focus();say('先填店名，再複�
 // 讀資料：先讀網站上每小時更新的檔案；太舊就直接向氣象署拿最新預報
 const json=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(u);return r.json()});
 const CWA='https://cwaopendata.s3.ap-northeast-1.amazonaws.com/';
+const force=/[?&]live\b/.test(location.search);   // 測試用：網址加 ?live 就一定直接向氣象署讀
 async function live(){
  const w=D.wave,f=D.wind;
- await Promise.allSettled([json(CWA+'Model/M-B0078-001.json').then(j=>{const d=j.cwaopendata.dataset,t=d.datasetInfo.IssueTime.slice(0,16);if(t<=w.issue)return;w.issue=t;
+ await Promise.allSettled([json(CWA+'Model/M-B0078-001.json').then(j=>{const d=j.cwaopendata.dataset,t=d.datasetInfo.IssueTime.slice(0,16);if(!force&&t<=w.issue)return;w.issue=t;D.direct=true;
    for(const q of d.location){const days=w.data[q.LocationCode],v=parseFloat(q.SignificantWaveHeight);if(!days||!(v>=0))continue;const k=q.DateTime.slice(0,10);(days[k]=days[k]||{})[+q.DateTime.slice(11,13)]=[v,((/\((\w+)\)/.exec(q.WaveDirectionForecast)||[])[1]||'').toUpperCase(),parseFloat(q.WavePeriod)||null]}}),
-  json(CWA+'Forecast/F-A0012-001.json').then(j=>{const d=j.cwaopendata.Dataset,t=d.DatasetInfo.IssueTime.slice(0,16);if(t<=f.issue)return;f.issue=t;const key={WindDirectionDescription:'dir',BeaufortScaleDescription:'bf',WaveHeightDescription:'wave',Weather:'wx'};
+  json(CWA+'Forecast/F-A0012-001.json').then(j=>{const d=j.cwaopendata.Dataset,t=d.DatasetInfo.IssueTime.slice(0,16);if(!force&&t<=f.issue)return;f.issue=t;const key={WindDirectionDescription:'dir',BeaufortScaleDescription:'bf',WaveHeightDescription:'wave',Weather:'wx'};
    for(const l of d.Locations.Location){const days=f.data[l.LocationName];if(!days)continue;for(const e of l.WeatherElement)for(const q of [].concat(e.Time)){const k=q.StartTime.slice(0,10);days[k]=days[k]||{};for(const n in q.ElementValue)if(key[n])days[k][key[n]]=q.ElementValue[n]}}})]);
 }
 const firstDay=()=>{const n=now();return +n.slice(11,13)>=18?shift(n.slice(0,10),1):n.slice(0,10)};
@@ -347,7 +348,7 @@ async function boot(first){
  if(first||S.day<today())S.day=firstDay();
  for(const k of Object.keys(S.spots)){const ok=own(D.areas,k)?D.areas[k].spots.map(q=>q[0]):[];S.spots[k]=[].concat(S.spots[k]||[]).filter(id=>ok.includes(id)).slice(0,MAX);if(!S.spots[k].length)delete S.spots[k]}
  ui();render();
- if(Date.now()-new Date(D.got+':00+08:00')>3*36e5){await live();ui();render()}
+ if(force||Date.now()-new Date(D.got+':00+08:00')>3*36e5){await live();ui();render()}
 }
 function restore(){
  try{Object.assign(S,JSON.parse(localStorage.getItem('seacard')||'{}'))}catch(e){}
