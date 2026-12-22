@@ -6,13 +6,13 @@ on:
 permissions:
   contents: write
 jobs:
-  probe:
+  test:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/probe.py
+      - run: python3 tools/sea_fetch.py 2>&1 | tee sea/run.txt
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add samples && git commit -m "氣象資料樣本" && git push
+          git add sea && git commit -m "測試資料" && git push
