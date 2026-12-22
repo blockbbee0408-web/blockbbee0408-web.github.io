@@ -1,0 +1,32 @@
+name: 海況資料
+# 每小時向中央氣象署拿公開資料，整理成 sea/now.json 和 sea/tide.json。
+# 不需要金鑰。要停掉就到 Actions 分頁選這個排程，按 Disable workflow。
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/sea_*", ".github/workflows/sea-data.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: sea-data
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: 抓資料
+        run: python3 tools/sea_fetch.py
+      - name: 有變動才存檔
+        if: ${{ !cancelled() }}
+        run: |
+          git add sea/now.json sea/tide.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "海況資料更新"
+          git pull --rebase origin main
+          git push
