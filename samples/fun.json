@@ -1,0 +1,324 @@
+{
+ "001": {
+  "has": {
+   "恆春": 0,
+   "後壁湖": 0,
+   "墾丁": 1,
+   "南灣": 1,
+   "小琉球": 0,
+   "綠島": 0,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"6e463dd7-dad0-4b50-ab67-11923048a038\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:35+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-001\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐24小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "003": {
+  "has": {
+   "恆春": 0,
+   "後壁湖": 0,
+   "墾丁": 1,
+   "南灣": 1,
+   "小琉球": 0,
+   "綠島": 0,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"3cb44d50-f7ff-4efd-be5c-f001c88579c8\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:06:48+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-003\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐12小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "005": {
+  "has": {
+   "恆春": 0,
+   "後壁湖": 0,
+   "墾丁": 1,
+   "南灣": 1,
+   "小琉球": 0,
+   "綠島": 0,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"c8b4fde2-b5be-4e70-a2dc-3f4682e28cb7\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:05:44+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-005\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來3天天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"露點溫度\", \"@unit\": \"攝氏度\"}, \"ApparentTemperature\": {\"@description\": \"體感溫度\", \"@unit\": \"攝氏度\"}, \"ComfortIndex\": {\"@description\": \"舒適度指數\", \"@unit\": \"NA\"}, \"ComfortIndexDescription\": {\"@description\": \"舒適度指數描述\", \"@unit\": \"NA\"}, \"R"
+ },
+ "013": {
+  "has": {
+   "恆春": 0,
+   "後壁湖": 0,
+   "墾丁": 0,
+   "南灣": 0,
+   "小琉球": 0,
+   "綠島": 0,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"6c4c50ef-d863-48b3-9ce2-6dc7d8927d42\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:39+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-013\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐24小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "015": {
+  "has": {
+   "恆春": 0,
+   "後壁湖": 0,
+   "墾丁": 0,
+   "南灣": 0,
+   "小琉球": 0,
+   "綠島": 0,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"3269a27e-bcea-44b8-b881-67a9f8557f93\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:06:54+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-015\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐12小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "019": {
+  "has": {
+   "恆春": 0,
+   "後壁湖": 0,
+   "墾丁": 0,
+   "南灣": 0,
+   "小琉球": 0,
+   "綠島": 0,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"57e01806-efe4-407b-82a1-8e91795ba071\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:40+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-019\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐24小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "025": {
+  "has": {
+   "恆春": 1,
+   "後壁湖": 1,
+   "墾丁": 0,
+   "南灣": 0,
+   "小琉球": 0,
+   "綠島": 2,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"866f2024-7ee1-4476-967d-d8b88348315a\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:42+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-025\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐24小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "031": {
+  "has": {
+   "恆春": 0,
+   "後壁湖": 0,
+   "墾丁": 0,
+   "南灣": 0,
+   "小琉球": 0,
+   "綠島": 0,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"4cc82772-9ce5-465d-a0d9-3b7db1be677a\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:44+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-031\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐24小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "037": {
+  "has": {
+   "恆春": 0,
+   "後壁湖": 0,
+   "墾丁": 1,
+   "南灣": 0,
+   "小琉球": 0,
+   "綠島": 0,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"626a0ca5-453b-4e93-843c-c8b1862f4088\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:47+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-037\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐24小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "039": {
+  "has": {
+   "恆春": 0,
+   "後壁湖": 0,
+   "墾丁": 1,
+   "南灣": 0,
+   "小琉球": 0,
+   "綠島": 0,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"b9d54fa6-923f-4e46-b8c7-b69b19ee09c7\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:06+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-039\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐12小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "043": {
+  "has": {
+   "恆春": 0,
+   "後壁湖": 0,
+   "墾丁": 0,
+   "南灣": 0,
+   "小琉球": 0,
+   "綠島": 2,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"fed0d85b-6014-4c00-854f-79314fd48a72\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:49+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-043\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐24小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "049": {
+  "has": {
+   "恆春": 0,
+   "後壁湖": 0,
+   "墾丁": 0,
+   "南灣": 0,
+   "小琉球": 0,
+   "綠島": 0,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"51ba5d9e-1789-402d-ad65-cfa2b98a8c2b\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:51+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-049\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐24小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "051": {
+  "has": {
+   "恆春": 0,
+   "後壁湖": 0,
+   "墾丁": 0,
+   "南灣": 0,
+   "小琉球": 0,
+   "綠島": 0,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"ceefe599-83c4-493c-9e00-163c05a91d51\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:10+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-051\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐12小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "055": {
+  "has": {
+   "恆春": 0,
+   "後壁湖": 0,
+   "墾丁": 1,
+   "南灣": 0,
+   "小琉球": 0,
+   "綠島": 0,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"69214b6c-6d01-48f8-969c-bc02b8319759\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:52+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-055\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐24小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "057": {
+  "has": {
+   "恆春": 0,
+   "後壁湖": 0,
+   "墾丁": 1,
+   "南灣": 0,
+   "小琉球": 0,
+   "綠島": 0,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"7b6ff98f-0c6d-44a9-a192-4360ce4428cb\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:11+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-057\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐12小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "061": {
+  "has": {
+   "恆春": 0,
+   "後壁湖": 0,
+   "墾丁": 0,
+   "南灣": 0,
+   "小琉球": 0,
+   "綠島": 0,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"aeb971b6-07a4-4d5e-b958-a6a56e8f83c4\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:53+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-061\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐24小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "063": {
+  "has": {
+   "恆春": 0,
+   "後壁湖": 0,
+   "墾丁": 0,
+   "南灣": 0,
+   "小琉球": 0,
+   "綠島": 0,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"552447a7-5095-4aac-a9a3-f89fdcfa6c1f\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:13+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-063\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐12小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "067": {
+  "has": {
+   "恆春": 0,
+   "後壁湖": 0,
+   "墾丁": 2,
+   "南灣": 0,
+   "小琉球": 0,
+   "綠島": 0,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"1e155586-df0c-4d2f-bc47-c9d98f933929\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:54+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-067\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐24小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "069": {
+  "has": {
+   "恆春": 0,
+   "後壁湖": 0,
+   "墾丁": 2,
+   "南灣": 0,
+   "小琉球": 0,
+   "綠島": 0,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"1fc0824d-6f31-4dc5-b637-bdac9cbbffd4\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:14+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-069\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐12小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "074": {
+  "has": {
+   "恆春": 1,
+   "後壁湖": 2,
+   "墾丁": 0,
+   "南灣": 0,
+   "小琉球": 0,
+   "綠島": 1,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"4ef71076-502f-4a55-af68-ca865a036d46\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:56+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-074\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐24小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "076": {
+  "has": {
+   "恆春": 1,
+   "後壁湖": 2,
+   "墾丁": 0,
+   "南灣": 0,
+   "小琉球": 0,
+   "綠島": 1,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"5e6a1659-a5d9-4d5a-a472-970eabf079e0\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:16+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-076\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐12小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "080": {
+  "has": {
+   "恆春": 4,
+   "後壁湖": 0,
+   "墾丁": 1,
+   "南灣": 2,
+   "小琉球": 0,
+   "綠島": 0,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"05ef2e23-0f77-49c4-a7b0-c3802ebab7a0\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:57+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-080\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐24小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ },
+ "082": {
+  "has": {
+   "恆春": 4,
+   "後壁湖": 0,
+   "墾丁": 1,
+   "南灣": 2,
+   "小琉球": 0,
+   "綠島": 0,
+   "蘭嶼": 0,
+   "浪高": 0,
+   "Wave": 0
+  },
+  "head": "{\"cwaopendata\": {\"@xmlns\": \"urn:cwa:gov:tw:cwacommon:0.1\", \"Identifier\": \"4a35745f-3088-4b06-8cd0-9623afca82da\", \"Sender\": \"weather@cwa.gov.tw\", \"Sent\": \"2026-12-22T23:07:17+08:00\", \"Status\": \"Actual\", \"Scope\": \"Public\", \"MsgType\": \"Issue\", \"Dataid\": \"B0053-082\", \"Source\": \"MFC\", \"Dataset\": {\"DatasetInfo\": {\"DatasetDescription\": \"臺灣各育樂區未來1週逐12小時天氣預報\", \"DatasetLanguage\": \"zh-TW\", \"DataValueInfo\": {\"Temperature\": {\"@description\": \"平均溫度\", \"@unit\": \"攝氏度\"}, \"DewPoint\": {\"@description\": \"平均露點溫度\", \"@unit\": \"攝氏度\"}, \"MaxTemperature\": {\"@description\": \"最高溫度\", \"@unit\": \"攝氏度\"}, \"MinTemperature\": {\"@description\": \"最低溫度\", \"@unit\": \"攝氏度\"}, \"MaxApparentTemperature\": {\"@description\": \"最高體感溫度\", \"@unit\": \"攝氏度\""
+ }
+}
