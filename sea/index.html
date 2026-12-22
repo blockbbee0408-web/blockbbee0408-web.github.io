@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>今日海況卡：潛水店每天發的海況圖</title>
+<meta name="description" content="墾丁、小琉球、綠島、東北角各潛點的浪高和潮汐，每小時從中央氣象署更新。填上店名，直接分享成限時動態或貼文圖片。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="今日海況卡">
+<meta property="og:description" content="各潛點浪高和潮汐自動帶入，填上店名就能發限動。">
+<meta property="og:url" content="https://blockbbee0408-web.github.io/sea/">
+<meta property="og:image" content="https://blockbbee0408-web.github.io/sea/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#084a82">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cwaopendata.s3.ap-northeast-1.amazonaws.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<style>
+/* 海藍色滿版放圖卡，白底放表單；紅色只用在分享按鈕和特報 */
+:root{--bg:#fff;--ink:#10222f;--mute:#526370;--line:#cfdae1;--field:#fff;--sea:#084a82;--red:#d8102f;--warn:#b80d27}
+@media (prefers-color-scheme:dark){:root{--bg:#0c1c28;--ink:#e9f1f5;--mute:#a4b6c1;--line:#2c4353;--field:#132a39;--sea:#06345b;--warn:#ff8b95}}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;-webkit-text-size-adjust:100%}
+h1{font-weight:900;font-size:30px;line-height:1.15;margin:0}
+h2{font-weight:900;font-size:21px;line-height:1.3;margin:0 0 10px}
+h2 small{font-weight:500;font-size:15px;color:var(--mute)}
+p{margin:0 0 10px}
+.app{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:100vh}
+.stage{background:var(--sea);color:#fff;padding:28px 24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center}
+.stage p{margin:0;font-size:15px}
+.stage img{display:block;width:auto;height:auto;max-width:100%;max-height:min(66vh,820px);border-radius:16px;background:#0b5fa5}
+.act{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+button,.pick{font-family:inherit;font-weight:700;font-size:16px;line-height:1.2;min-height:46px;padding:0 15px;border-radius:10px;border:1.5px solid var(--line);background:var(--field);color:var(--ink);cursor:pointer}
+.act button{border-color:rgba(255,255,255,.55);background:transparent;color:#fff}
+.act .go{background:var(--red);border-color:var(--red);padding:0 24px;font-size:17px}
+#msg:empty{display:none}
+.side{padding:28px max(24px,3vw) 60px;max-width:720px;display:flex;flex-direction:column}
+.side>section{padding:22px 0;border-top:1.5px solid var(--line)}
+.side>section:first-of-type{padding-top:0;border-top:0}
+.side.new>#set{order:-1;border-top:0;padding-top:0}
+.side.new>section:first-of-type{padding-top:22px;border-top:1.5px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips+.chips,.chips+label,.chips+.row{margin-top:12px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips .sw{width:46px;padding:0}
+.chips .sw[aria-pressed=true]{box-shadow:0 0 0 3px var(--bg),0 0 0 5.5px var(--ink)}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px}
+.full{grid-column:1/-1}
+label,.lab{display:block;font-weight:700;font-size:15px;margin:0 0 5px}
+label small,.lab small{font-weight:400;color:var(--mute);font-size:14px}
+input[type=text]{width:100%;font-family:inherit;font-weight:500;font-size:16px;line-height:1.4;color:var(--ink);background:var(--field);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:46px}
+input::placeholder{color:var(--mute);opacity:1}
+input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:var(--sea);flex:none}
+@media (prefers-color-scheme:dark){input[type=checkbox]{accent-color:#7dbbe6}}
+.tick{display:flex;gap:10px;align-items:flex-start;font-weight:500;cursor:pointer;margin:14px 0 0;min-height:44px}
+.tick input{margin-top:2px}
+:is(input,select,button,a):focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.note{color:var(--mute);font-size:15px}
+.warn{color:var(--warn);font-weight:700;margin:14px 0 0}
+table{width:100%;border-collapse:separate;border-spacing:3px;margin:0 -3px 8px;font-variant-numeric:tabular-nums}
+th{font-weight:700;text-align:left}
+thead th{font-size:14px;color:var(--mute);font-weight:500;text-align:center;padding:0 0 2px}
+thead th:first-child{text-align:left}
+tbody td{width:13.9%;text-align:center;border-radius:6px;font:700 18px/1 "Barlow Semi Condensed","Noto Sans TC",sans-serif;height:48px;background:var(--f);color:var(--t)}
+tbody th label{display:grid;grid-template-columns:20px minmax(0,1fr);column-gap:9px;align-items:center;margin:0;min-height:48px;line-height:1.25;cursor:pointer;font-size:16px}
+tbody th small{grid-column:2;font-size:13px;white-space:nowrap}
+.w0{--f:#e4f0f8;--t:#10222f}.w1{--f:#c0dcee;--t:#10222f}.w2{--f:#90c1e1;--t:#10222f}.w3{--f:#5b9dcc;--t:#0a1720}.w4{--f:#0b5fa5;--t:#fff}.w5{--f:#07365f;--t:#fff}.wx{--f:transparent;--t:var(--mute)}
+#src ul{padding-left:1.2em;margin:0}#src li{margin-bottom:7px;color:var(--mute);font-size:15px}
+#src a{color:inherit}
+@media (min-width:901px){.stage{position:sticky;top:0;height:100vh;overflow:auto}}
+@media (max-width:900px){.app{grid-template-columns:minmax(0,1fr)}.stage{padding:22px 16px 18px}.stage img{max-height:64vh}.side{max-width:none;padding:24px 16px 60px}}
+@media (max-width:360px){tbody th small{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<main class="app">
+<section class="stage" aria-label="圖卡預覽">
+<h1>今日海況卡</h1>
+<p>潮汐和各潛點浪高自動帶入，填上店名就能發。</p>
+<img id="out" alt="海況圖卡預覽" width="1080" height="1920">
+<div class="act">
+<button type="button" class="go" id="share" hidden>分享圖片</button>
+<button type="button" id="save">下載圖片</button>
+<button type="button" id="copy">複製文字版</button>
+</div>
+<p id="msg" role="status"></p>
+</section>
+<form class="side" id="form" autocomplete="off">
+<section aria-labelledby="h1a">
+<h2 id="h1a">地區和日期</h2>
+<div class="chips" id="area" role="group" aria-label="地區"></div>
+<div class="chips" id="days" role="group" aria-label="日期"></div>
+<p class="warn" id="warn" hidden></p>
+</section>
+<section aria-labelledby="h1b">
+<h2 id="h1b">潛點浪高 <small>公尺</small></h2>
+<table id="tab"><thead></thead><tbody></tbody></table>
+<p class="note" id="tabnote"></p>
+<p class="note" id="obs"></p>
+<label class="tick"><input type="checkbox" id="sea"><span id="seat"></span></label>
+</section>
+<section aria-labelledby="h1c">
+<h2 id="h1c">出團狀態</h2>
+<div class="chips" id="stat" role="group" aria-label="狀態"></div>
+<label for="statx" style="margin-top:12px">自己寫 <small>最多 10 個字</small></label>
+<input type="text" id="statx" maxlength="10">
+</section>
+<section aria-labelledby="h1d">
+<h2 id="h1d">店裡補充</h2>
+<div class="row">
+<div><label for="vis">能見度</label><input type="text" id="vis" maxlength="10" placeholder="約 10 m"></div>
+<div><label for="temp">水溫</label><input type="text" id="temp" maxlength="10"></div>
+<div class="full"><label for="note">一句話</label><input type="text" id="note" maxlength="22" placeholder="出團前一小時再確認一次"></div>
+<div class="full"><label for="wave">浪高 <small>想改用自己的數字才填，會取代各潛點的預報</small></label><input type="text" id="wave" maxlength="12" placeholder="例如 0.5–1 m"></div>
+</div>
+</section>
+<section id="set" aria-labelledby="h1e">
+<h2 id="h1e">店家設定</h2>
+<div class="row">
+<div class="full"><label for="shop">店名</label><input type="text" id="shop" maxlength="16" autocomplete="organization" placeholder="你的店名"></div>
+<div class="full"><span class="lab">尺寸</span><div class="chips" id="size" role="group" aria-label="尺寸"></div></div>
+<div class="full"><span class="lab">顏色</span><div class="chips" id="color" role="group" aria-label="顏色"></div></div>
+</div>
+<div class="chips" style="margin-top:16px">
+<button type="button" id="logob">放店家標誌</button>
+<button type="button" id="logox" hidden>移除標誌</button>
+<button type="button" id="link">複製本店連結</button>
+<input type="file" id="logof" accept="image/*" hidden>
+</div>
+<p class="note" style="margin-top:10px">設定存在這支手機裡。用本店連結打開，店名、地區和潛點會自動帶好，可以傳給同事。</p>
+</section>
+<section id="src" aria-labelledby="h1f">
+<h2 id="h1f">資料怎麼來</h2>
+<ul>
+<li>浪高：中央氣象署「休閒娛樂海氣象預報」，各潛點每 3 小時一筆。圖卡上寫的是 6 時到 18 時的最小到最大值。</li>
+<li>潮汐：中央氣象署未來一個月潮汐預報，潮高是相對海圖的公分數。</li>
+<li>沿海風浪、水溫：中央氣象署海面天氣預報和潮位站、浮標觀測。沿海預報涵蓋整片外海，通常比灣內潛點大。</li>
+<li>數字照氣象署發布的內容顯示，這裡不做自己的預報，也不判斷能不能下水。請以現場狀況和教練判斷為準。</li>
+<li>後壁湖遊艇港規定，持續浪高 1.5 公尺以上並插紅旗時，禁止浮潛、岸潛和船潛。</li>
+<li>資料來源：交通部中央氣象署 2026 年開放資料 M-B0078-001、F-A0012-001、F-A0021-001、O-B0075-001、W-C0033-001，依<a href="https://data.gov.tw/license" rel="noopener">政府資料開放授權條款第 1 版</a>使用。</li>
+</ul>
+</section>
+</form>
+</main>
+<noscript><p style="padding:20px">這個工具需要開啟 JavaScript。</p></noscript>
+<script>
+(()=>{
+const $=i=>document.getElementById(i),own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k||''),HRS=[6,9,12,15,18],MAX=4;
+const STAT=['正常出團','看現場再決定','岸潛可、船潛停','今天休息'];
+const COLORS={blue:['#0b5fa5','#eaf4fb','海藍'],teal:['#00736f','#e6f4f1','湖綠'],deep:['#17324a','#edf1f4','深藍'],coral:['#c2352b','#fdefec','珊瑚']};
+const SIZE={story:['限動 9:16','限動'],post:['貼文 4:5','貼文']};
+const DIR={N:'北',NNE:'北北東',NE:'東北',ENE:'東北東',E:'東',ESE:'東南東',SE:'東南',SSE:'南南東',S:'南',SSW:'南南西',SW:'西南',WSW:'西南西',W:'西',WNW:'西北西',NW:'西北',NNW:'北北西'};
+const S={area:'kt',day:'',shop:'',size:'story',color:'blue',spots:{},note:'',sea:true,on:'',stat:STAT[1],vis:'',temp:'',wave:''};
+const STABLE=['area','shop','size','color','spots','note','sea'],DAILY=['on','stat','vis','temp','wave'];
+let D=null,T=null,logo=null,file=null,loadedAt=0;
+
+// 日期一律用台灣時間
+const now=()=>new Date().toLocaleString('sv-SE',{timeZone:'Asia/Taipei'}).replace(' ','T'),today=()=>now().slice(0,10);
+const shift=(d,n)=>{const x=new Date(d+'T12:00:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};
+const md=d=>+d.slice(5,7)+'/'+ +d.slice(8,10),wk=d=>'日一二三四五六'[new Date(d+'T12:00:00Z').getUTCDay()],hh=t=>+t.slice(11,13)+' 時';
+const hm=m=>String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+const A=()=>D.areas[S.area],picks=()=>S.spots[S.area]||A().pick,nameOf=id=>(A().spots.find(q=>q[0]===id)||[])[1];
+
+// 氣象署文字預報縮短：「4至5陣風7級晚轉5至6陣風8級」變成「4–6 級，陣風 8 級」
+const span=(t,re)=>{const n=(t.match(re)||[]).map(Number);if(!n.length)return null;const a=Math.min(...n),b=Math.max(...n);return{t:a===b?String(a):a+'–'+b,one:n.length===1}};
+function bf(t){let g=0,below=true;const rest=t.replace(/陣風(\d+)級(以下)?/g,(m,n,b)=>{if(+n>g){g=+n;below=!!b}else if(+n===g&&!b)below=false;return' '}),r=span(rest,/\d+/g);
+ return r?r.t+' 級'+(r.one&&/級以下/.test(rest)?'以下':'')+(g?'，陣風 '+g+' 級'+(below?'以下':''):''):t}
+function mt(t){const r=span(t,/\d+(\.\d+)?/g);return r?r.t+' m'+(r.one&&/以下/.test(t)?' 以下':''):t}
+function seaText(){const w=(D.wind.data?.[A().sea]||{})[S.day];return w?w.dir+' '+bf(w.bf)+'，浪高 '+mt(w.wave):''}
+
+// 潛點浪高：6 時到 18 時
+const cells=id=>{const q=(D.wave.data?.[id]||{})[S.day];return HRS.map(h=>q&&q[h]||null)};
+const range=id=>{const v=cells(id).filter(Boolean).map(x=>x[0]);if(!v.length)return null;const a=Math.min(...v),b=Math.max(...v);return{a,b,t:(a===b?a.toFixed(1):a.toFixed(1)+'–'+b.toFixed(1))+' m'}};
+function hours(ids){const h=new Set();ids.forEach(id=>cells(id).forEach((v,i)=>v&&h.add(HRS[i])));const l=[...h].sort((a,b)=>a-b);return l.length>1?l[0]+'–'+l[l.length-1]+' 時':l.length?l[0]+' 時':''}
+function tempAuto(){const p=A().temp,o=p&&D.obs?.[p[0]]?.temp;if(!o||S.day>shift(today(),1))return null;const d=o[1].slice(0,10);return{v:o[0].toFixed(1)+'°C',at:p[1]+' '+(d===S.day?'':md(d)+' ')+hh(o[1])}}
+
+// 圖卡上要放的內容，圖片版和文字版共用
+function content(){
+ const demo=!S.shop,ids=picks(),withWave=S.wave?[]:ids.filter(range),big=[],t=S.temp?{v:S.temp}:tempAuto(),vis=S.vis||(demo?'約 10 m':'');
+ withWave.forEach(id=>big.push([nameOf(id)+'　浪高',range(id).t]));
+ if(S.wave)big.push(['浪高',S.wave]);
+ const extra=[t&&['水溫',t.v,t.at],vis&&['能見度',vis]].filter(Boolean),lines=[];
+ while(big.length<MAX&&extra.length){const [k,v,at]=extra.shift();big.push([k+(at?'　'+at:''),v])}
+ if(extra.length)lines.push(extra.map(([k,v,at])=>k+' '+v+(at?'（'+at+'）':'')).join('　'));
+ if(!withWave.length&&ids.length)lines.push('潛點　'+ids.map(nameOf).join('、'));
+ const sea=S.sea&&seaText();if(sea)lines.push(A().sea+'　'+sea);
+ const issue=withWave.length?D.wave.issue:sea?D.wind.issue:'';
+ return{demo,big,lines,vis,t,withWave,sea,
+  src:'資料：中央氣象署'+(issue?' '+md(issue)+' '+hh(issue)+'預報':'')+(withWave.length?'，浪高為 '+hours(withWave):'')+'。',
+  note:S.note||(demo?'出團前一小時再確認一次':'')};
+}
+
+const CJK='"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif',font=(w,s)=>w+' '+s+'px "Barlow Semi Condensed",'+CJK;
+function draw(cv){
+ const story=S.size==='story',W=1080,H=story?1920:1350,[sea,sky]=COLORS[S.color],ink='#10222f',soft='#41535f',c=cv.getContext('2d'),M=72,C=content(),a=A();
+ cv.width=W;cv.height=H;c.textBaseline='alphabetic';
+ const Y=story?{shop:270,date:334,stat:510,note:592,tide:700,hi:880,lo:1086,tick:1220,g:1310,row:178,val:90,line:62,foot:1836}:{shop:112,date:168,stat:316,note:386,tide:470,hi:606,lo:752,tick:864,g:924,row:130,val:73,line:48,foot:1318};
+ const tx=(x,X,y,w,z,col,al)=>{c.font=font(w,z);c.fillStyle=col;c.textAlign=al||'left';c.fillText(x,X,y)};
+ const fit=(x,w,z,max)=>{let k=z;for(;k>22;k-=2){c.font=font(w,k);if(c.measureText(x).width<=max)break}return k};
+ c.fillStyle=sky;c.fillRect(0,0,W,H);
+ let X=M;
+ if(logo){const h=story?112:96,w=Math.min(logo.width/logo.height*h,300);c.drawImage(logo,M,Y.shop-(story?66:58),w,h);X=M+w+28}
+ const name=S.shop||'你的店名';
+ tx(name,X,Y.shop,900,fit(name,900,story?62:54,W-M-X-(C.demo?190:0)),ink);
+ tx(a.name+'　'+md(S.day)+'（'+wk(S.day)+'）',X,Y.date,500,story?42:38,soft);
+ if(C.demo){const w=150,h=58,x=W-M-w,y=Y.shop-50;c.fillStyle='#d8102f';c.beginPath();c.roundRect?c.roundRect(x,y,w,h,12):c.rect(x,y,w,h);c.fill();tx('示範',x+w/2,y+42,700,34,'#fff','center')}
+ tx(S.stat,M,Y.stat,900,fit(S.stat,900,story?142:118,W-M*2),ink);
+ if(C.note)tx(C.note,M,Y.note,500,fit(C.note,500,story?44:38,W-M*2),soft);
+ // 潮汐：滿潮和乾潮之間用餘弦連起來，水面就是潮位
+ const L=T[a.tide],i=L.findIndex(q=>q[0]===S.day),pts=[];
+ for(let d=-1;d<=1;d++){const q=L[i+d];if(q)for(const [k,m,v] of q[3])pts.push([d*24+m/60,v,k])}
+ if(!L[i-1]){const [p,q]=pts;pts.unshift([p[0]-(q[0]-p[0])*2,q[1],q[2]])}
+ if(!L[i+1]){const n=pts.length,p=pts[n-1],q=pts[n-2];pts.push([p[0]+(p[0]-q[0])*1.2,q[1],q[2]])}
+ const at=h=>{for(let j=0;j<pts.length-1;j++){const [p,vp]=pts[j],[q,vq]=pts[j+1];if(h>=p&&h<=q)return vp+(vq-vp)*(1-Math.cos(Math.PI*(h-p)/(q-p)))/2}return h<pts[0][0]?pts[0][1]:pts[pts.length-1][1]};
+ const all=L.flatMap(q=>q[3].map(e=>e[2])),lo=Math.min(...all),hi=Math.max(...all),y=v=>Y.lo-(v-lo)/(hi-lo)*(Y.lo-Y.hi),x=h=>h/24*W;
+ c.beginPath();c.moveTo(0,H);for(let k=0;k<=240;k++)c.lineTo(x(k/10),y(at(k/10)));c.lineTo(W,H);c.closePath();c.fillStyle=sea;c.fill();
+ tx(a.tideName+'潮汐　潮差'+L[i][2]+'　農曆 '+L[i][1],M,Y.tide,700,story?40:34,ink);
+ for(const [k,m,v] of L[i][3]){
+  const px=x(m/60),py=y(v),lab=hm(m),sub=(k?'滿潮 ':'乾潮 ')+v,z=story?48:42,q=story?32:28;
+  c.beginPath();c.arc(px,py,11,0,7);c.fillStyle='#fff';c.fill();c.lineWidth=6;c.strokeStyle=k?ink:sea;c.stroke();
+  c.font=font(700,z);let w=c.measureText(lab).width;c.font=font(500,q);w=Math.max(w,c.measureText(sub).width)/2;const cx=Math.min(Math.max(px,w+28),W-w-28);
+  if(k){tx(lab,cx,py-q-26,700,z,ink,'center');tx(sub,cx,py-22,500,q,ink,'center')}
+  else{tx(lab,cx,py+z+16,700,z,'#fff','center');tx(sub,cx,py+z+q+24,500,q,'#fff','center')}}
+ for(const h of [6,12,18])tx(h+' 時',x(h),Y.tick,500,story?28:25,'rgba(255,255,255,.72)','center');
+ // 下半部：最多四格大字，其餘放成一行一行
+ const rows=Math.ceil(C.big.length/2),g=Y.g+(rows<2?Math.round(Y.row*.28):0);
+ C.big.forEach(([k,v],j)=>{const cx=j%2?W/2+20:M,cy=g+(j>>1)*Y.row;tx(k,cx,cy,500,fit(k,500,story?36:31,W/2-M-20),'rgba(255,255,255,.86)');tx(v,cx,cy+Y.val,700,fit(v,700,story?96:78,W/2-M-30),'#fff')});
+ let ly=g+rows*Y.row+(story?6:2);
+ for(const l of C.lines){tx(l,M,ly,500,fit(l,500,story?40:33,W-M*2),'#fff');ly+=Y.line}
+ const fz=story?27:23;tx(C.src+(story?'':'能不能下水，以現場教練判斷為準。'),M,story?Y.foot-38:Y.foot,500,fit(C.src+(story?'':'能不能下水，以現場教練判斷為準。'),500,fz,W-M*2),'rgba(255,255,255,.86)');
+ if(story)tx('能不能下水，以現場教練判斷為準。',M,Y.foot,500,fz,'rgba(255,255,255,.86)');
+}
+
+// 文字版：貼到 LINE 群組
+function text(){
+ const C=content(),a=A(),q=T[a.tide].find(q=>q[0]===S.day),o=[];
+ o.push((S.shop?'【'+S.shop+'】':'')+a.name+'海況 '+md(S.day)+'（'+wk(S.day)+'）',S.stat.trim()+(S.note?'，'+S.note:''));
+ if(S.wave)o.push('浪高 '+S.wave);else if(C.withWave.length)o.push('浪高（'+hours(C.withWave)+'）：'+C.withWave.map(id=>nameOf(id)+' '+range(id).t).join('、'));
+ const e=[C.t&&'水溫 '+C.t.v+(C.t.at?'（'+C.t.at+'）':''),S.vis&&'能見度 '+S.vis].filter(Boolean).join('，');if(e)o.push(e);
+ o.push(a.tideName+'潮汐：'+q[3].map(([k,m])=>hm(m)+(k?' 滿潮':' 乾潮')).join('、')+'（潮差'+q[2]+'）');
+ if(C.sea)o.push(a.sea+'：'+C.sea);
+ o.push(C.src+'能不能下水，以現場教練判斷為準。');
+ return o.filter(Boolean).join('\n');
+}
+
+// 字型分批下載，先畫一次，字到了再補畫
+const cv=document.createElement('canvas'),seen=new Set();let timer=0,url='';
+function fonts(){if(!D||!T)return;const C=content(),s=[...new Set([S.shop,S.stat,C.note,C.src,A().name,A().tideName,'你的店名示範潮汐潮差大中小農曆滿潮乾潮時能不下水，以現場教練判斷為準。（）日一二三四五六',...C.big.flat(),...C.lines].join(''))].filter(c=>c.charCodeAt(0)>127&&!seen.has(c)).join('');
+ if(!s||!document.fonts?.load)return;[...s].forEach(c=>seen.add(c));
+ Promise.all([900,700,500].map(w=>document.fonts.load(w+' 40px "Noto Sans TC"',s)).concat([700,500].map(w=>document.fonts.load(w+' 40px "Barlow Semi Condensed"','0123456789:–.')))).then(paint,()=>{})}
+function paint(){if(!D||!T||!T[A().tide].some(q=>q[0]===S.day))return;draw(cv);clearTimeout(timer);timer=setTimeout(()=>cv.toBlob(b=>{if(!b)return;const n='海況_'+A().name+'_'+S.day.slice(5).replace('-','')+'_'+SIZE[S.size][1]+'.png';
+  file=new File([b],n,{type:'image/png'});const u=URL.createObjectURL(b),o=$('out');o.onload=()=>{if(url&&url!==u)URL.revokeObjectURL(url);url=u};o.width=cv.width;o.height=cv.height;o.src=u;o.alt=text()},'image/png'),60)}
+function render(){keep();paint();fonts()}
+
+function keep(){
+ S.on=today();try{localStorage.setItem('seacard',JSON.stringify(Object.fromEntries([...STABLE,...DAILY].map(k=>[k,S[k]]))))}catch(e){}
+ try{history.replaceState(null,'',S.shop?'#'+hash():location.pathname+location.search)}catch(e){}
+}
+const hash=()=>new URLSearchParams({shop:S.shop,area:S.area,spots:picks().join(','),color:S.color,size:S.size}).toString();
+
+// 表單
+const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+const chip=(id,list,cur,set)=>{const box=$(id),i=[...box.children].indexOf(document.activeElement);
+ box.replaceChildren(...list.map(([v,l,x])=>{const b=el('button',{type:'button',textContent:l});b.setAttribute('aria-pressed',v===cur);if(x)x(b);b.onclick=()=>{set(v);ui();render()};return b}));
+ if(i>=0&&box.children[i])box.children[i].focus({preventScroll:true})};
+const level=h=>h<.5?0:h<1?1:h<1.5?2:h<2?3:h<3?4:5;
+function ui(){
+ const a=A(),t0=today(),L=T[a.tide].map(q=>q[0]).filter(d=>d>=t0),pk=picks();
+ if(!L.length){say('潮汐資料過期了，請晚點再打開。');return}
+ if(!L.includes(S.day))S.day=L.includes(firstDay())?firstDay():L[0];
+ chip('area',Object.entries(D.areas).map(([k,v])=>[k,v.name]),S.area,v=>{S.area=v;S.wave='';S.temp=''});
+ chip('days',L.slice(0,3).map((d,i)=>[d,['今天','明天','後天'][i]+' '+md(d)]),S.day,v=>{S.day=v;S.wave=''});
+ const later=L.slice(3),sel=el('select',{className:'pick',onchange:e=>{if(e.target.value){S.day=e.target.value;S.wave='';ui();render()}}},el('option',{value:'',textContent:'其他日期'}),...later.map(d=>el('option',{value:d,textContent:md(d)+'（'+wk(d)+'）'})));
+ sel.setAttribute('aria-label','其他日期');sel.value=later.includes(S.day)?S.day:'';$('days').append(sel);
+ const w=(D.warn?.[a.county]||[]).filter(q=>q[2]>now().slice(0,16));$('warn').hidden=!w.length;$('warn').textContent=w.map(q=>'氣象署對'+a.county+'發布'+q[0]+'，到 '+md(q[2])+' '+q[2].slice(11,16)).join('；')+'。';
+ // 浪高表，浪小的排前面
+ const rows=a.spots.map(([id,n])=>({id,n,v:cells(id),r:range(id)})).sort((p,q)=>(p.r?p.r.b*100+p.r.a:9e9)-(q.r?q.r.b*100+q.r.a:9e9)),any=rows.some(r=>r.r);
+ $('tab').tHead.replaceChildren(el('tr',{},el('th',{textContent:'放上圖卡'}),...HRS.map(h=>el('th',{textContent:h+' 時'}))));
+ $('tab').tBodies[0].replaceChildren(...rows.map(r=>{const m=r.v.filter(Boolean),mid=m[m.length>>1],box=el('input',{type:'checkbox',checked:pk.includes(r.id)});
+  box.onchange=()=>{const p=picks().slice();if(box.checked){if(p.length>=MAX){box.checked=false;say('圖卡最多放 '+MAX+' 個潛點，先取消一個再選。');return}p.push(r.id)}else p.splice(p.indexOf(r.id),1);S.spots[S.area]=a.spots.map(q=>q[0]).filter(id=>p.includes(id));say('');render()};
+  const l=el('label',{},box,el('span',{textContent:r.n}));if(mid)l.append(el('small',{textContent:(DIR[mid[1]]||'')+(mid[2]?' '+Math.round(mid[2])+' 秒':'')}));
+  return el('tr',{},el('th',{scope:'row'},l),...r.v.map(v=>el('td',{className:v?'w'+level(v[0]):'wx',textContent:v?v[0].toFixed(1):'–'})))}));
+ $('tabnote').textContent=any?'氣象署 '+md(D.wave.issue)+' '+hh(D.wave.issue)+'發布，浪小的排前面。小字是浪從哪個方向來、週期幾秒。':'氣象署的潛點預報只到未來三天，這天還沒有。可以在「店裡補充」自己填浪高。';
+ const b=a.buoy,o=b&&D.obs?.[b[0]],tp=a.temp&&D.obs?.[a.temp[0]]?.temp,g=[];
+ if(o?.wave)g.push(b[1]+' '+hh(o.wave[1])+'：浪高 '+o.wave[0].toFixed(1)+' m'+(o.per?'、週期 '+Math.round(o.per[0])+' 秒':'')+(o.bf?'、風 '+o.bf[0]+' 級'+(o.gust?'（陣風 '+o.gust[0]+' 級）':''):'')+(o.temp?'、水溫 '+o.temp[0].toFixed(1)+'°C':'')+'。');
+ if(tp)g.push(a.temp[1]+' '+hh(tp[1])+'：水溫 '+tp[0].toFixed(1)+'°C。');
+ $('obs').textContent=g.length?'現場觀測　'+g.join(''):'';$('obs').hidden=!g.length;
+ const st=seaText();$('sea').checked=S.sea;$('sea').closest('label').hidden=!st;$('seat').textContent='放上'+a.sea+'預報：'+st;
+ chip('stat',STAT.map(v=>[v,v]),S.stat,v=>{S.stat=v});
+ chip('size',Object.entries(SIZE).map(([k,v])=>[k,v[0]]),S.size,v=>{S.size=v});
+ chip('color',Object.entries(COLORS).map(([k,v])=>[k,'',e=>{e.className='sw';e.style.background=v[0];e.setAttribute('aria-label',v[2])}]),S.color,v=>{S.color=v});
+ for(const k of ['shop','vis','temp','note','wave'])if(document.activeElement!==$(k))$(k).value=S[k];
+ if(document.activeElement!==$('statx'))$('statx').value=S.stat;
+ const ta=tempAuto();$('temp').placeholder=ta?ta.v+'（'+ta.at+'）':'例如 25°C';
+ $('logox').hidden=!logo;$('logob').textContent=logo?'換標誌':'放店家標誌';
+}
+const say=t=>{$('msg').textContent=t};
+for(const k of ['shop','vis','temp','note','wave'])$(k).addEventListener('input',e=>{S[k]=e.target.value.trim();render()});
+$('statx').addEventListener('input',e=>{S.stat=e.target.value.trim()||'　';render();$('stat').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===S.stat))});
+$('sea').addEventListener('change',e=>{S.sea=e.target.checked;render()});
+$('form').addEventListener('submit',e=>e.preventDefault());
+
+// 標誌縮小後存在手機裡
+const setLogo=src=>new Promise(r=>{const im=new Image();im.onload=()=>{logo=im;r(true)};im.onerror=()=>r(false);im.src=src});
+$('logob').onclick=()=>$('logof').click();
+$('logof').onchange=e=>{const f=e.target.files[0];if(!f)return;const u=URL.createObjectURL(f),im=new Image();
+ im.onload=async()=>{const k=Math.min(1,480/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);
+  const d=c.toDataURL('image/png');try{localStorage.setItem('seacard-logo',d)}catch(x){}await setLogo(d);ui();render()};
+ im.onerror=()=>say('這個檔案讀不出來，請換一張 PNG 或 JPG。');im.src=u};
+$('logox').onclick=()=>{logo=null;$('logof').value='';try{localStorage.removeItem('seacard-logo')}catch(e){}ui();render()};
+
+// 分享、下載、複製
+const canShare=(()=>{try{return navigator.canShare&&navigator.canShare({files:[new File([''],'a.png',{type:'image/png'})]})}catch(e){return false}})();
+$('share').hidden=!canShare;if(!canShare)$('save').className='go';
+$('share').onclick=async()=>{if(!file)return;try{await navigator.share({files:[file]});say('')}catch(e){if(e.name!=='AbortError')say('分享沒有成功，請長按圖片儲存。')}};
+$('save').onclick=()=>{if(!file)return;const u=URL.createObjectURL(file),l=el('a',{href:u,download:file.name});document.body.append(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),2e4);say('已下載。如果沒有反應，請長按圖片儲存。')};
+async function put(t,ok){try{await navigator.clipboard.writeText(t);say(ok)}catch(e){const x=el('textarea',{value:t});x.style.cssText='position:fixed;opacity:0';document.body.append(x);x.select();let r=false;try{r=document.execCommand('copy')}catch(e){}x.remove();say(r?ok:'複製沒有成功，請再試一次。')}}
+$('copy').onclick=()=>put(text(),'文字版已複製，可以貼到 LINE 群組。');
+$('link').onclick=()=>{if(!S.shop){$('shop').focus();say('先填店名，再複製本店連結。');return}put(location.origin+location.pathname+'?openExternalBrowser=1#'+hash(),'本店連結已複製。')};
+
+// 讀資料：先讀網站上每小時更新的檔案；太舊就直接向氣象署拿最新預報
+const json=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(u);return r.json()});
+const CWA='https://cwaopendata.s3.ap-northeast-1.amazonaws.com/';
+async function live(){
+ const w=D.wave,f=D.wind;
+ await Promise.allSettled([json(CWA+'Model/M-B0078-001.json').then(j=>{const d=j.cwaopendata.dataset,t=d.datasetInfo.IssueTime.slice(0,16);if(t<=w.issue)return;w.issue=t;
+   for(const q of d.location){const days=w.data[q.LocationCode],v=parseFloat(q.SignificantWaveHeight);if(!days||!(v>=0))continue;const k=q.DateTime.slice(0,10);(days[k]=days[k]||{})[+q.DateTime.slice(11,13)]=[v,((/\((\w+)\)/.exec(q.WaveDirectionForecast)||[])[1]||'').toUpperCase(),parseFloat(q.WavePeriod)||null]}}),
+  json(CWA+'Forecast/F-A0012-001.json').then(j=>{const d=j.cwaopendata.Dataset,t=d.DatasetInfo.IssueTime.slice(0,16);if(t<=f.issue)return;f.issue=t;const key={WindDirectionDescription:'dir',BeaufortScaleDescription:'bf',WaveHeightDescription:'wave',Weather:'wx'};
+   for(const l of d.Locations.Location){const days=f.data[l.LocationName];if(!days)continue;for(const e of l.WeatherElement)for(const q of [].concat(e.Time)){const k=q.StartTime.slice(0,10);days[k]=days[k]||{};for(const n in q.ElementValue)if(key[n])days[k][key[n]]=q.ElementValue[n]}}})]);
+}
+const firstDay=()=>{const n=now();return +n.slice(11,13)>=18?shift(n.slice(0,10),1):n.slice(0,10)};
+async function boot(first){
+ try{const k='?'+Math.floor(Date.now()/3e5);const [n,t]=await Promise.all([json('now.json'+k),json('tide.json'+k)]);D=n;T=t.data;loadedAt=Date.now()}
+ catch(e){if(!D){say('海況資料讀不到，請確認網路後重新整理。');return}}
+ if(first){restore();$('form').classList.toggle('new',!S.shop)}
+ if(S.on!==today())Object.assign(S,{stat:STAT[1],vis:'',temp:'',wave:''});
+ if(!own(D.areas,S.area))S.area='kt';
+ if(first||S.day<today())S.day=firstDay();
+ for(const k of Object.keys(S.spots)){const ok=own(D.areas,k)?D.areas[k].spots.map(q=>q[0]):[];S.spots[k]=[].concat(S.spots[k]||[]).filter(id=>ok.includes(id)).slice(0,MAX);if(!S.spots[k].length)delete S.spots[k]}
+ ui();render();
+ if(Date.now()-new Date(D.got+':00+08:00')>3*36e5){await live();ui();render()}
+}
+function restore(){
+ try{Object.assign(S,JSON.parse(localStorage.getItem('seacard')||'{}'))}catch(e){}
+ const h=new URLSearchParams(location.hash.slice(1));
+ if(h.get('shop')){S.shop=h.get('shop').slice(0,16);if(own(D.areas,h.get('area')))S.area=h.get('area');if(h.get('spots'))S.spots[S.area]=h.get('spots').split(',');if(own(COLORS,h.get('color')))S.color=h.get('color');if(own(SIZE,h.get('size')))S.size=h.get('size')}
+ if(!own(COLORS,S.color))S.color='blue';if(!own(SIZE,S.size))S.size='story';if(!S.spots||typeof S.spots!=='object')S.spots={};
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&loadedAt&&Date.now()-loadedAt>18e5)boot(false)});
+let saved='';try{saved=localStorage.getItem('seacard-logo')||''}catch(e){}
+Promise.resolve(saved&&setLogo(saved)).then(()=>boot(true));
+window.__card={S,ui,render,draw,text,content,bf,mt,cv,get D(){return D},get T(){return T},live};
+})();
+</script>
+</body>
+</html>
