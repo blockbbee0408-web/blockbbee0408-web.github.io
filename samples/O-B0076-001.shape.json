@@ -1,0 +1,176 @@
+{
+ "cwaopendata": {
+  "@xmlns": "urn:cwa:gov:tw:cwacommon:0.1",
+  "Identifier": "6b948aea-3b90-476e-a8ef-d2eaa50a742c",
+  "DatasetID": "O-MMC-0001",
+  "DatasetName": "即時海況觀測",
+  "DataItemID": "O-MMC-0001-00004",
+  "Sender": "od@cwa.gov.tw",
+  "Sent": "2026-12-22T23:06:02+08:00",
+  "Status": "Actual",
+  "Scope": "Public",
+  "MsgType": "Issue",
+  "Resources": {
+   "Resource": {
+    "Metadata": {
+     "ResourceID": "O-MMC-0001-00004",
+     "ResourceName": "中央氣象署海象觀測_浮標站與潮位站測站資料",
+     "ResourceDescription": "中央氣象署所屬本島各站之潮位資料皆根據內政部國土測繪中心所公告之一等水準點以及潮位站參考水準點高程值引測至臺灣高程基準(TWVD2001)，即以基隆平均海水面當作零點。離島潮位站(例如:澎湖、金門、馬祖、蘭嶼、綠島等)或是海上觀測樁通常引測至當地平均海水面當作零點，並未聯測回臺灣本島。全臺各地之即時海象觀測資料，內容包含潮位站、資料浮標站、波浪站等觀測站，觀測項目包含潮位、海溫、波浪、風、氣壓、海流等等氣象元素。stationStatus與obsStatus為空值表示無資料回傳，0表示 無觀測，1表示 傳送，2表示 停送。",
+     "Language": "zh",
+     "Sources": {
+      "Source": [
+       {
+        "Title": "即時海況所屬觀測站說明",
+        "Path": "https://opendata.cwa.gov.tw/dataset/forecast/O-B0076-001",
+        "Description": "請到中央氣象署氣象資料開放平臺提供的連結取得所需說明資料"
+       },
+       {
+        "Title": "Abbreviation for unit of measure - as defined within WMO No. 306 Common code-table C-6 1List of units for TDCFs1. (use wmo abbreviation)",
+        "Path": "http://codes.wmo.int/common/unit"
+       }
+      ]
+     },
+     "Temporal": {
+      "Description": "即時海況觀測狀態 / 更新頻率為每天",
+      "Update": "2026-12-22T23:06:02+08:00"
+     },
+     "Spatial": {
+      "CoordinateReferenceSystem": {
+       "EPSGCode": "EPSG:4326",
+       "CoordinateName": "WGS84",
+       "CoordinateDatum": "World Geodetic System 1984(EPSG:6326)",
+       "CoordinateFormat": "decimal degrees"
+      }
+     }
+    },
+    "Data": {
+     "SeaSurfaceObs": {
+      "Location": [
+       {
+        "Station": {
+         "StationID": "46761F",
+         "StationName": "成功浮球式波浪站",
+         "StationNameEN": "Chenggong Wave Station",
+         "StationLongitude": "121.4201",
+         "StationLatitude": "23.1325",
+         "StationAttribute": "浮球站",
+         "StationAttributeEN": "Buoy Station",
+         "StationAddress": "三仙臺海岬北面約700公尺，水深約28公尺",
+         "StationAddressEN": "About 700 meters north of Sanxiantai Cape, the water depth is about 28 meters",
+         "County": {
+          "CountyName": "臺東縣",
+          "CountyNameEN": "Taitung County"
+         },
+         "Town": {
+          "TownName": "成功鎮",
+          "TownNameEN": "Chenggong Township"
+         },
+         "Area": {
+          "AreaName": "成功大武沿海",
+          "AreaNameEN": "Chenggong Dawu inshore"
+         },
+         "StationChargeIns": "交通部中央氣象署",
+         "StationChargeInsEN": "Central Weather Administration  Ministry of Transportation and Communications"
+        },
+        "Description": null,
+        "Sequence": "0",
+        "StationObsStatus": {
+         "StationStatus": "1",
+         "ObservedPropertyNames": "WaveHeight,WaveDirection,WaveDirectionDescription,WavePeriod,SeaTemperature",
+         "ObservedProperties": {
+          "WaveHeight": {
+           "ObsStatus": "1"
+          },
+          "WaveDirection": {
+           "ObsStatus": "1"
+          },
+          "WaveDirectionDescription": {
+           "ObsStatus": "1"
+          },
+          "WavePeriod": {
+           "ObsStatus": "1"
+          },
+          "SeaTemperature": {
+           "ObsStatus": "1"
+          }
+         },
+         "StationObsTimes": null
+        }
+       },
+       {
+        "Station": {
+         "StationID": "C4A06",
+         "StationName": "淡海潮位站",
+         "StationNameEN": "Danhai",
+         "StationLongitude": "121.4075",
+         "StationLatitude": "25.1839",
+         "StationAttribute": "潮位站",
+         "StationAttributeEN": "Tidal Station",
+         "StationAddress": "漁人碼頭第3泊地外堤",
+         "StationAddressEN": "Tamsui District Fishing Port in New Taipei City",
+         "County": {
+          "CountyName": "新北市",
+          "CountyNameEN": "New Taipei City"
+         },
+         "Town": {
+          "TownName": "淡水區",
+          "TownNameEN": "Danshui District"
+         },
+         "Area": {
+          "AreaName": "彭佳嶼基隆海面",
+          "AreaNameEN": "Pengjiayu-Keelung inshore"
+         },
+         "StationChargeIns": "交通部中央氣象署",
+         "StationChargeInsEN": "Central Weather Administration  Ministry of Transportation and Communications"
+        },
+        "Description": null,
+        "Sequence": "4",
+        "StationObsStatus": {
+         "StationStatus": "1",
+         "ObservedPropertyNames": "TideHeight,TideLevel,SeaTemperature",
+         "ObservedProperties": {
+          "TideHeight": {
+           "ObsStatus": "1"
+          },
+          "TideLevel": {
+           "ObsStatus": "1"
+          },
+          "WindSpeed": {
+           "ObsStatus": "0"
+          },
+          "WindScale": {
+           "ObsStatus": "0"
+          },
+          "WindDirection": {
+           "ObsStatus": "0"
+          },
+          "WindDirectionDescription": {
+           "ObsStatus": "0"
+          },
+          "MaximumWindSpeed": {
+           "ObsStatus": "0"
+          },
+          "MaximumWindScale": {
+           "ObsStatus": "0"
+          },
+          "SeaTemperature": {
+           "ObsStatus": "1"
+          },
+          "Temperature": {
+           "ObsStatus": "0"
+          },
+          "StationPressure": {
+           "ObsStatus": "0"
+          }
+         },
+         "StationObsTimes": null
+        }
+       },
+       "...共84筆"
+      ]
+     }
+    }
+   }
+  }
+ }
+}
