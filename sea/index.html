@@ -144,7 +144,7 @@ tbody th small{grid-column:2;font-size:13px;white-space:nowrap}
 <li>浪高：中央氣象署「休閒娛樂海氣象預報」，各潛點每 3 小時一筆。圖卡上寫的是 6 時到 18 時的最小到最大值。</li>
 <li>潮汐：中央氣象署未來一個月潮汐預報，潮高是相對海圖的公分數。</li>
 <li>沿海風浪、水溫：中央氣象署海面天氣預報和潮位站、浮標觀測。沿海預報涵蓋整片外海，通常比灣內潛點大。</li>
-<li>數字照氣象署發布的內容顯示，這裡不做自己的預報，也不判斷能不能下水。請以現場狀況和教練判斷為準。</li>
+<li>數字照氣象署發布的內容顯示，這裡不做自己的預報，也不判斷能不能下水。請以現場狀況和教練判斷為準。想核對可以看<a href="https://www.cwa.gov.tw/V8/C/L/Snorkeling/Snorkeling.html?PID=N007" rel="noopener">氣象署的浮潛頁面</a>。</li>
 <li>後壁湖遊艇港規定，持續浪高 1.5 公尺以上並插紅旗時，禁止浮潛、岸潛和船潛。</li>
 <li>資料來源：交通部中央氣象署 2026 年開放資料 M-B0078-001、F-A0012-001、F-A0021-001、O-B0075-001、W-C0033-001，依<a href="https://data.gov.tw/license" rel="noopener">政府資料開放授權條款第 1 版</a>使用。</li>
 </ul>
@@ -172,9 +172,9 @@ const A=()=>D.areas[S.area],picks=()=>S.spots[S.area]||A().pick,nameOf=id=>(A().
 
 // 氣象署文字預報縮短：「4至5陣風7級晚轉5至6陣風8級」變成「4–6 級，陣風 8 級」
 const span=(t,re)=>{const n=(t.match(re)||[]).map(Number);if(!n.length)return null;const a=Math.min(...n),b=Math.max(...n);return{t:a===b?String(a):a+'–'+b,one:n.length===1}};
-function bf(t){let g=0,below=true;const rest=t.replace(/陣風(\d+)級(以下)?/g,(m,n,b)=>{if(+n>g){g=+n;below=!!b}else if(+n===g&&!b)below=false;return' '}),r=span(rest,/\d+/g);
- return r?r.t+' 級'+(r.one&&/級以下/.test(rest)?'以下':'')+(g?'，陣風 '+g+' 級'+(below?'以下':''):''):t}
-function mt(t){const r=span(t,/\d+(\.\d+)?/g);return r?r.t+' m'+(r.one&&/以下/.test(t)?' 以下':''):t}
+function bf(t){let g=0,tail='',storm='';const rest=t.replace(/(雷雨區)?陣風(\d+)級(以[上下])?/g,(m,z,n,b)=>{n=+n;if(n>g){g=n;tail=b||'';storm=z||''}else if(n===g){if(!b)tail='';if(!z)storm=''}return' '}),r=span(rest,/\d+/g),b=/級(以[上下])/.exec(rest);
+ return r?r.t+' 級'+(r.one&&b?b[1]:'')+(g?'，'+storm+'陣風 '+g+' 級'+tail:''):t}
+function mt(t){const r=span(t,/\d+(\.\d+)?/g),b=/以[上下]/.exec(t);return r?(r.one&&/約/.test(t)?'約 ':'')+r.t+' m'+(r.one&&b?' '+b[0]:''):t}
 function seaText(){const w=(D.wind.data?.[A().sea]||{})[S.day];return w?w.dir+' '+bf(w.bf)+'，浪高 '+mt(w.wave):''}
 
 // 潛點浪高：6 時到 18 時
