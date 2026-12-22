@@ -1,0 +1,18 @@
+name: sea-dev
+on:
+  push:
+    branches: [sea-dev]
+    paths: ["tools/**", ".github/workflows/sea-dev.yml"]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/probe.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add samples && git commit -m "氣象資料樣本" && git push
