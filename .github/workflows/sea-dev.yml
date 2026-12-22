@@ -11,7 +11,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/sea_fetch.py 2>&1 | tee sea/run.txt
+      - run: mkdir -p sea; python3 tools/sea_fetch.py > sea/run.txt 2>&1 || echo "exit $?" >> sea/run.txt
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
