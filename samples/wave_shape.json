@@ -1,0 +1,47 @@
+{
+ "cwaopendata": {
+  "@xmlns": "urn:cwa:gov:tw:cwacommon:0.1",
+  "identifier": "fc673a13-614f-4904-b479-8b03fa08ea6e",
+  "sender": "od@cwa.gov.tw",
+  "sent": "2026-12-22T21:18:05+08:00",
+  "status": "Actual",
+  "msgType": "Issue",
+  "dataid": "M-B0078-001",
+  "scope": "Public",
+  "dataset": {
+   "datasetInfo": {
+    "datasetDescription": "休閒娛樂海氣象預報模式資料(站號, 站名, 經度, 緯度, 浪高, 浪向, 週期, 流向, 流速)",
+    "IssueTime": "2026-12-22T18:00:00+08:00",
+    "StartTime": "2026-12-22T22:00:00+08:00",
+    "EndTime": "2026-12-25T22:00:00+08:00"
+   },
+   "location": [
+    {
+     "LocationCode": "A00100",
+     "LocationName": "頭城",
+     "Longitude": "121.85",
+     "Latitude": "24.85",
+     "DateTime": "2026-12-23T00:00:00+08:00",
+     "SignificantWaveHeight": "0.9",
+     "WaveDirectionForecast": "東(E)",
+     "WavePeriod": "6.0",
+     "OceanCurrentDirectionForecast": "北北西(NNW)",
+     "OceanCurrentSpeed": "0.19"
+    },
+    {
+     "LocationCode": "A00100",
+     "LocationName": "頭城",
+     "Longitude": "121.85",
+     "Latitude": "24.85",
+     "DateTime": "2026-12-23T03:00:00+08:00",
+     "SignificantWaveHeight": "0.9",
+     "WaveDirectionForecast": "東(E)",
+     "WavePeriod": "6.1",
+     "OceanCurrentDirectionForecast": "東北東(ENE)",
+     "OceanCurrentSpeed": "< 0.10"
+    },
+    "...共4080筆"
+   ]
+  }
+ }
+}

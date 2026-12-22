@@ -1,0 +1,18 @@
+{
+ "x-amz-id-2": "rhF7xdQcZ9L3JY6i7jiultjI7cINNuqQXxjGbqaYPULZQNNqQ5R7fE/EoXYpROFNVMe3wwXVdzIgOg+PSQ+Isn2LB1PgRvn8",
+ "x-amz-request-id": "1E5Q3H0H8R20PB7Q",
+ "Server": "AmazonS3",
+ "Date": "Tue, 22 Dec 2026 15:26:16 GMT",
+ "Access-Control-Allow-Origin": "*",
+ "Access-Control-Allow-Methods": "HEAD, GET",
+ "Access-Control-Expose-Headers": "ETag, x-amz-meta-custom-header",
+ "Access-Control-Max-Age": "3000",
+ "Vary": "Origin, Access-Control-Request-Headers, Access-Control-Request-Method",
+ "Last-Modified": "Tue, 22 Dec 2026 13:20:53 GMT",
+ "ETag": "\"a9546fbc5d8c217b84213e9b9b0d4f5d-1\"",
+ "x-amz-server-side-encryption": "AES256",
+ "Accept-Ranges": "bytes",
+ "Content-Type": "binary/octet-stream",
+ "Content-Length": "197859",
+ "Connection": "close"
+}
