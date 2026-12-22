@@ -164,7 +164,7 @@ const STABLE=['area','shop','size','color','spots','note','sea'],DAILY=['on','st
 let D=null,T=null,logo=null,file=null,loadedAt=0;
 
 // 日期一律用台灣時間
-const now=()=>new Date().toLocaleString('sv-SE',{timeZone:'Asia/Taipei'}).replace(' ','T'),today=()=>now().slice(0,10);
+const now=()=>new Date(Date.now()+288e5).toISOString().slice(0,19),today=()=>now().slice(0,10);
 const shift=(d,n)=>{const x=new Date(d+'T12:00:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};
 const md=d=>+d.slice(5,7)+'/'+ +d.slice(8,10),wk=d=>'日一二三四五六'[new Date(d+'T12:00:00Z').getUTCDay()],hh=t=>+t.slice(11,13)+' 時';
 const hm=m=>String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');

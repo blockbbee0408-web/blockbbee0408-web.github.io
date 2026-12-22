@@ -24,7 +24,8 @@ KEEP = (NOW - timedelta(days=1)).strftime("%Y-%m-%d")  # 留到昨天，潮汐�
 def get(key):
     for i in range(3):
         try:
-            with urllib.request.urlopen(BASE + key, timeout=90) as r:
+            req = urllib.request.Request(BASE + key, headers={"User-Agent": "sea-card (blockbbee0408-web.github.io)"})
+            with urllib.request.urlopen(req, timeout=90) as r:
                 return r.read()
         except Exception:
             if i == 2:
