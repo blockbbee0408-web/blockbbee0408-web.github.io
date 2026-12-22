@@ -1,0 +1,1472 @@
+[
+ {
+  "LocationName": "彭佳嶼基隆海面",
+  "WeatherElement": [
+   {
+    "ElementName": "天氣現象",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "多雲局部雨",
+       "WeatherCode": "29"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰時多雲局部雨",
+       "WeatherCode": "30"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰局部雨",
+       "WeatherCode": "30"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰時多雲局部雨",
+       "WeatherCode": "30"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "多雲",
+       "WeatherCode": "4"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "風向描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏東風"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏東轉東南風"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "東南轉偏北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏北轉東北風"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "蒲福風級描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "4至5陣風7級晚轉5至6陣風8級"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "5至6陣風8級下午轉4至5陣風7級"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "4至5陣風7級晨轉5至6陣風8級下午再轉6至7陣風9級"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "6至7陣風9級"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "6至7陣風9級晨轉5至6陣風8級下午再轉4至5陣風7級"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "浪高描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "1至2公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "2轉3公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "3轉5公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "5轉4公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "4轉3公尺"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "浪型描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "小浪至中浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "中浪轉大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "LocationName": "宜蘭蘇澳沿海",
+  "WeatherElement": [
+   {
+    "ElementName": "天氣現象",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰局部雨",
+       "WeatherCode": "30"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰時多雲局部雨",
+       "WeatherCode": "30"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰時多雲局部雨",
+       "WeatherCode": "30"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰局部雨",
+       "WeatherCode": "30"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰局部雨",
+       "WeatherCode": "30"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "風向描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏東風"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏東轉偏南風"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏南轉偏北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏北轉東北風"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "蒲福風級描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "4至5陣風7級"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "4至5陣風7級晨轉5至6陣風8級下午再轉4至5陣風7級"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "4至5陣風7級上午轉5至6陣風8級下午再轉6至7陣風9級"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "6至7陣風9級晨轉7至8陣風10級下午再轉6至7陣風9級"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "6至7陣風9級下午轉4至5陣風7級"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "浪高描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "1至2公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "1至2公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "2轉5公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "4至5公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "5轉4再轉3公尺"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "浪型描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "小浪至中浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "小浪至中浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "中浪轉大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "LocationName": "新竹鹿港沿海",
+  "WeatherElement": [
+   {
+    "ElementName": "天氣現象",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "晴時多雲",
+       "WeatherCode": "2"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "多雲時晴",
+       "WeatherCode": "3"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰局部雨",
+       "WeatherCode": "30"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "多雲局部雨",
+       "WeatherCode": "29"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "晴時多雲",
+       "WeatherCode": "2"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "風向描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "東北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "東北轉偏北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏北轉東北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "東北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "東北風"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "蒲福風級描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "5至6陣風8級"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "5至6陣風8級晨轉6至7陣風9級"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "6至7陣風9級下午轉8至9陣風11級"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "8至9陣風11級下午轉7至8陣風10級"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "7至8陣風10級下午轉6至7陣風9級"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "浪高描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "3轉2公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "2轉3公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "3轉5公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "4至5公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "5轉4公尺"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "浪型描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪轉中浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "中浪轉大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "LocationName": "枋寮恆春沿海",
+  "WeatherElement": [
+   {
+    "ElementName": "天氣現象",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰時多雲",
+       "WeatherCode": "6"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "晴時多雲",
+       "WeatherCode": "2"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "多雲局部雨",
+       "WeatherCode": "29"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰天",
+       "WeatherCode": "7"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰局部雨",
+       "WeatherCode": "30"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "風向描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "東北轉偏東風"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏東轉東北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "東北轉偏北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏北轉東北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "東北轉偏東風"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "蒲福風級描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "4至5陣風7級"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "4至5陣風7級"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "4至5陣風7級晚轉5至6陣風8級"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "5至6陣風8級"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "5至6陣風8級上午轉6至7陣風9級"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "浪高描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "1至2公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "1至2公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "2轉3公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "2至3公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "3轉2公尺"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "浪型描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "小浪至中浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "小浪至中浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "中浪轉大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "中浪至大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪轉中浪"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "LocationName": "成功臺東沿海",
+  "WeatherElement": [
+   {
+    "ElementName": "天氣現象",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰局部雨",
+       "WeatherCode": "30"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "多雲時晴",
+       "WeatherCode": "3"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "多雲局部雨",
+       "WeatherCode": "29"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰局部雨",
+       "WeatherCode": "30"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰時多雲局部雨",
+       "WeatherCode": "30"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "風向描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏北風"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "蒲福風級描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "4至5陣風7級"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "4至5陣風7級上午轉5至6陣風8級"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "5至6陣風8級下午轉6至7陣風9級"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "6至7陣風9級"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "6至7陣風9級晨轉5至6陣風8級"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "浪高描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "2至3公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "2至3公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "3轉2再轉4公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "4轉5公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "5轉4再轉3公尺"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "浪型描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "中浪至大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "中浪至大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪轉中浪再轉大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "LocationName": "臺東大武沿海",
+  "WeatherElement": [
+   {
+    "ElementName": "天氣現象",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰局部雨",
+       "WeatherCode": "30"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "多雲時晴",
+       "WeatherCode": "3"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "多雲局部雨",
+       "WeatherCode": "29"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰局部雨",
+       "WeatherCode": "30"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰局部雨",
+       "WeatherCode": "30"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "風向描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏北轉東北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "東北轉偏北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏北轉東北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "東北轉偏北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "偏北風"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "蒲福風級描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "6至7陣風9級"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "6至7陣風9級"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "6至7陣風9級晨轉5至6陣風8級晚再轉6至7陣風9級"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "6至7陣風9級"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "6至7陣風9級上午轉7至8陣風10級下午再轉6至7陣風9級"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "浪高描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "3轉4再轉3公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "2至3公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "2至3公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "3轉5公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "5轉4公尺"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "浪型描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "中浪至大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "中浪至大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "LocationName": "綠島蘭嶼海面",
+  "WeatherElement": [
+   {
+    "ElementName": "天氣現象",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰局部雨",
+       "WeatherCode": "30"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "多雲局部雨",
+       "WeatherCode": "29"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "多雲時陰局部雨",
+       "WeatherCode": "30"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰局部雨",
+       "WeatherCode": "30"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "Weather": "陰局部雨",
+       "WeatherCode": "30"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "風向描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "東北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "東北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "東北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "東北風"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WindDirectionDescription": "東北風"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "蒲福風級描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "5至6陣風8級"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "5至6陣風8級上午轉6至7陣風9級"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "6至7陣風9級晨轉5至6陣風8級下午再轉7至8陣風10級"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "7至8陣風10級"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "BeaufortScaleDescription": "7至8陣風10級上午轉6至7陣風9級"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "浪高描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "3至4公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "3至4公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "4轉3再轉4公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "4轉5公尺"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WaveHeightDescription": "5轉4公尺"
+      }
+     }
+    ]
+   },
+   {
+    "ElementName": "浪型描述",
+    "Time": [
+     {
+      "StartTime": "2026-12-23T00:00:00+08:00",
+      "EndTime": "2026-12-24T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-24T00:00:00+08:00",
+      "EndTime": "2026-12-25T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-25T00:00:00+08:00",
+      "EndTime": "2026-12-26T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-26T00:00:00+08:00",
+      "EndTime": "2026-12-27T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪"
+      }
+     },
+     {
+      "StartTime": "2026-12-27T00:00:00+08:00",
+      "EndTime": "2026-12-28T00:00:00+08:00",
+      "ElementValue": {
+       "WaveTypeDescription": "大浪"
+      }
+     }
+    ]
+   }
+  ]
+ }
+]
