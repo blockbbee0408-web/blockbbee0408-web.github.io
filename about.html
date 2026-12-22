@@ -11,6 +11,11 @@
 <meta property="og:description" content="實領多少的資料來源、計算公式與更新紀錄：2027 年最低工資、勞保費率 13%、健保 5.17% 與各項投保分級表。">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://blockbbee0408-web.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://blockbbee0408-web.github.io/about.html">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13242e">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -103,19 +108,48 @@ tbody tr:last-child td{border-bottom:0}
 .pn a{font-weight:600;text-decoration:none;padding:10px 0}
 footer{background:var(--deep);color:var(--on)}
 footer p{font-size:14px;margin:0 0 6px}
+
+.form{display:grid;gap:14px}
+.form .money input{font-size:26px;padding:8px 0}
+.form .opt2{font-weight:400;color:var(--mute)}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.act button{font:600 15px/1 Overpass,"PingFang TC","Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.act button.go{background:var(--ink);color:var(--bg)}
+.act button:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+.vh{font-size:clamp(24px,4vw,32px);font-weight:800;line-height:1.2;margin:0 0 6px}
+.vs{margin:0 0 6px}
+.ck{border-top:1px solid var(--line);padding:14px 0}
+.ck p{margin:0}
+.ck .t{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:800;margin-bottom:4px}
+.tag{font-size:14px;font-weight:800;padding:5px 11px;border-radius:999px;background:var(--line);white-space:nowrap}
+.tag.low{background:var(--mag);color:var(--onacc)}
+.tag.high{background:var(--brown);color:var(--onacc)}
+.tag.ok{background:var(--teal);color:var(--onacc)}
+.loss{border-radius:14px;background:var(--sea);padding:14px 16px;margin-top:6px}
+.loss p{margin:0 0 6px}.loss ul{margin:0;padding-left:1.2em}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;position:relative;padding:0 0 14px 44px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:800;font-size:15px}
+.tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:16px clamp(18px,3vw,40px);align-items:start;margin-top:22px}
+@media (max-width:820px){.tool{grid-template-columns:minmax(0,1fr)}}
+.promo{display:flex;flex-wrap:wrap;gap:14px}
+.promo a{flex:1 1 280px;display:block;text-decoration:none;background:var(--panel);border:1.5px solid var(--ink);border-radius:16px;padding:18px 20px}
+.promo a b{display:block;font-size:20px;line-height:1.3;margin-bottom:4px}
+.promo a:hover{border-color:var(--mag)}
+.promo a:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
 </style>
 
 </head>
 <body data-store="0">
-<header class="top band"><div class="wrap"><a class="logo" href="index.html">實領多少</a><nav aria-label="主選單"><a href="index.html#calc">試算</a><a href="index.html#list">月薪對照</a><a href="about.html">資料來源</a></nav></div></header>
+<header class="top band"><div class="wrap"><a class="logo" href="index.html">實領多少</a><nav aria-label="主選單"><a href="index.html">月薪試算</a><a href="check.html">薪資單檢查</a><a href="bonus.html">年終試算</a></nav></div></header>
 <section class="band"><div class="wrap prose">
 <h1>資料來源與計算方式</h1>
-<p>本站依勞動部、勞保局、健保署、財政部公開的分級表與費率計算，金額四捨五入到元。資料更新：2026-12-15。</p>
+<p>本站依勞動部、勞保局、健保署、財政部公開的分級表與費率計算，金額四捨五入到元。資料更新：2026-12-22。</p>
 <h2>怎麼算</h2>
 <ul>
-<li>投保級距：月薪資總額落在分級表哪一級，就用那一級的金額。勞保上限 45,800 元、健保上限 313,000 元、勞退上限 150,000 元。</li>
+<li>投保級距：月薪資總額落在分級表哪一級，就用那一級的金額。2027 年的上限：勞保 45,800 元、就業保險 50,600 元、健保 313,000 元、勞退 150,000 元。</li>
 <li>勞保（普通事故）：勞保投保薪資 × 12% × 20%。</li>
-<li>就業保險：投保薪資 × 1% × 20%，和勞保分開四捨五入，與勞保局分擔金額表的算法相同。</li>
+<li>就業保險：就保投保薪資 × 1% × 20%，和勞保分開四捨五入。2026 年和勞保共用分級表，2027 年起改用就保自己的分級表。</li>
 <li>健保：投保金額 × 5.17% × 30%，四捨五入後乘以（1＋眷屬數），眷屬最多算 3 人。</li>
 <li>勞退自提：月提繳工資 × 自提率（0% 到 6%）。</li>
 <li>公司負擔：勞保與就保 70%，健保 60% ×（1＋平均眷口數 0.56），勞退 6%。不含依行業別計算的職災保險，以及工資墊償基金。</li>
@@ -124,17 +158,17 @@ footer p{font-size:14px;margin:0 0 6px}
 <h2>還在等官方公告的部分</h2>
 <ul>
 <li>健保 2027 年投保金額分級表：衛福部已預告第一級改為 30,900 元、刪除 30,300 元級距，預定元旦施行。本站已先套用，正式公告後再核對。</li>
-<li>就業保險投保薪資上限：法律已修正，勞動部說明預計 2027 年元旦調高到 50,000 元，並另訂就保專用的分級表；分級表公告前，本站仍以 45,800 元計算。</li>
-<li>116 年度薪資所得扣繳稅額表：公布後補上所得稅預扣試算。</li>
+<li>就業保險投保薪資分級表：勞動部 2026 年 12 月 3 日預告的草案共 12 級、上限 50,600 元，預計元旦和就業保險法修正案一起施行。本站已先套用，正式發布後再核對。</li>
+<li>116 年度薪資所得扣繳稅額表：財政部已公告 2027 年的免稅額、扣除額和課稅級距不變，扣繳表公布後再核對起扣金額。</li>
 </ul>
 <h2>資料來源</h2>
-<ul><li><a href="https://www.mol.gov.tw/1607/1632/1633/99195/" rel="noopener">勞動部：2027 年起最低工資調為月薪 30,900 元、時薪 205 元</a></li><li><a href="https://www.mol.gov.tw/1607/1632/1633/101409/" rel="noopener">勞動部：配合最低工資修正勞保、職災保險、勞退分級表（2026-11-27）</a></li><li><a href="https://www.bli.gov.tw/0005475.html" rel="noopener">勞保局：勞工保險投保薪資分級表（116 年 1 月 1 日起適用）</a></li><li><a href="https://www.bli.gov.tw/0102606.html" rel="noopener">勞保局：一般單位保險費分擔金額表（普通事故 12%、就業保險 1%）</a></li><li><a href="https://www.bli.gov.tw/0101077.html" rel="noopener">勞保局：勞工退休金月提繳分級表（116 年 1 月 1 日生效）</a></li><li><a href="https://www.mohw.gov.tw/dl-103924-c6f6647a-0ee9-4b45-b9bd-d54f39ba814b.html" rel="noopener">健保會：116 年度健保費率審議結果，建議維持 5.17%</a></li><li><a href="https://www.nhi.gov.tw/ch/dl-93508-d686c1e5bad442a08382e5eb648ae512-1.pdf" rel="noopener">健保署：保險費負擔金額表（115 年版，用於逐級驗算）</a></li><li><a href="https://www.nhi.gov.tw/ch/dl-80722-3a1c591f3afb48f7bf4ecca33e2d7974-1.pdf" rel="noopener">健保署：投保金額分級表第十一、十二組（最高 313,000 元）</a></li><li><a href="https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/withheld-rule/rule/NM11BZY" rel="noopener">財政部：薪資所得如何辦理扣繳</a></li></ul>
+<ul><li><a href="https://www.mol.gov.tw/1607/1632/1633/99195/" rel="noopener">勞動部：2027 年起最低工資調為月薪 30,900 元、時薪 205 元</a></li><li><a href="https://www.mol.gov.tw/1607/1632/1633/101409/" rel="noopener">勞動部：配合最低工資修正勞保、職災保險、勞退分級表（2026-11-27）</a></li><li><a href="https://www.bli.gov.tw/0005475.html" rel="noopener">勞保局：勞工保險投保薪資分級表（116 年 1 月 1 日起適用）</a></li><li><a href="https://join.gov.tw/policies/detail/373d65ec-0fb8-4ebf-a812-980666220e05" rel="noopener">勞動部：預告「就業保險投保薪資分級表」草案（2026-12-03，上限 50,600 元）</a></li><li><a href="https://www.bli.gov.tw/0102606.html" rel="noopener">勞保局：一般單位保險費分擔金額表（普通事故 12%、就業保險 1%）</a></li><li><a href="https://www.bli.gov.tw/0101077.html" rel="noopener">勞保局：勞工退休金月提繳分級表（116 年 1 月 1 日生效）</a></li><li><a href="https://www.mohw.gov.tw/dl-103924-c6f6647a-0ee9-4b45-b9bd-d54f39ba814b.html" rel="noopener">健保會：116 年度健保費率審議結果，建議維持 5.17%</a></li><li><a href="https://www.nhi.gov.tw/ch/dl-93508-d686c1e5bad442a08382e5eb648ae512-1.pdf" rel="noopener">健保署：保險費負擔金額表（115 年版，用於逐級驗算）</a></li><li><a href="https://www.nhi.gov.tw/ch/dl-80722-3a1c591f3afb48f7bf4ecca33e2d7974-1.pdf" rel="noopener">健保署：投保金額分級表第十一、十二組（最高 313,000 元）</a></li><li><a href="https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/withheld-rule/rule/NM11BZY" rel="noopener">財政部：薪資所得如何辦理扣繳</a></li></ul>
 <h2>更新紀錄</h2>
-<ul><li>2026-12-15：補充說明：就業保險投保薪資上限預計 2027 年元旦調高到 50,000 元。</li><li>2026-12-13：建立 2027 年版（最低工資 30,900 元、勞保費率 13%、新投保級距）。</li></ul>
+<ul><li>2026-12-22：就業保險改用勞動部 12 月 3 日預告的新分級表（上限 50,600 元），月薪 45,801 元以上的金額重新計算；新增薪資單檢查與年終獎金實領試算。</li><li>2026-12-15：補充說明：就業保險投保薪資上限預計 2027 年元旦調高到 50,000 元。</li><li>2026-12-13：建立 2027 年版（最低工資 30,900 元、勞保費率 13%、新投保級距）。</li></ul>
 <h2>免責聲明</h2>
 <p>本站試算僅供參考，不構成法律或稅務意見。部分工時、職業工會、外籍勞工、65 歲以上等特殊身分的算法不同，實際金額以主管機關公告與公司薪資單為準。</p>
 </div></section>
-<footer class="band"><div class="wrap"><p>試算結果僅供參考，實際金額以勞保局、健保署公告及公司薪資單為準。</p><p>資料更新：2026-12-15・<a href="about.html">資料來源與計算方式</a>・<a href="privacy.html">隱私權政策</a></p><p>© 2026 實領多少</p></div></footer>
+<footer class="band"><div class="wrap"><p>試算結果僅供參考，實際金額以勞保局、健保署公告及公司薪資單為準。</p><p>資料更新：2026-12-22・<a href="about.html">資料來源與計算方式</a>・<a href="privacy.html">隱私權政策</a></p><p>© 2026 實領多少</p></div></footer>
 
 </body>
 </html>
